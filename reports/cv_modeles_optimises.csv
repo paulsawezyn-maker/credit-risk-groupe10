@@ -1,0 +1,5 @@
+,AUC validation,écart-type,AUC entraînement,sur-apprentissage
+XGBoost,0.7891,0.0045,0.827,0.0379
+Random Forest,0.788,0.0045,0.83,0.042
+Réseau de neurones (MLP),0.7789,0.0058,0.8027,0.0238
+Régression logistique,0.7632,0.007,0.7675,0.0044

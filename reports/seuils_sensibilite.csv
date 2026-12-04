@@ -1,0 +1,5 @@
+ratio de coût FN/FP,seuil théorique,seuil choisi (train),coût test : sans modèle,coût test : seuil 50 %,coût test : seuil choisi,défauts détectés,clients signalés
+2,0.333,0.325,0.442,0.319,0.302,0.524,0.208
+3,0.25,0.25,0.664,0.459,0.398,0.608,0.272
+5,0.167,0.145,1.106,0.739,0.546,0.808,0.512
+10,0.091,0.095,2.212,1.438,0.681,0.922,0.712

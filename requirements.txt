@@ -1,0 +1,12 @@
+pandas==2.3.3
+numpy
+scikit-learn==1.6.1
+xgboost==2.1.4
+imbalanced-learn==0.12.4
+shap==0.49.1
+matplotlib
+seaborn
+openpyxl
+xlrd
+jupyter
+python-pptx

@@ -1,0 +1,6 @@
+# Données brutes : téléchargées automatiquement depuis l'UCI par src/data.py
+data/raw/*
+!data/raw/.gitkeep
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

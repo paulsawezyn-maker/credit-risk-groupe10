@@ -1,0 +1,29 @@
+{
+  "logit": {
+    "C": 14.528246637516036
+  },
+  "rf": {
+    "max_depth": 15,
+    "max_features": "sqrt",
+    "min_samples_leaf": 66,
+    "n_estimators": 495
+  },
+  "xgb": {
+    "colsample_bytree": 0.647816842918857,
+    "learning_rate": 0.01371674915054392,
+    "max_depth": 5,
+    "min_child_weight": 12,
+    "n_estimators": 489,
+    "reg_lambda": 11.31892099052994,
+    "subsample": 0.8157368967662603
+  },
+  "mlp": {
+    "alpha": 0.0002001342062287998,
+    "hidden_layer_sizes": [
+      64,
+      32,
+      16
+    ],
+    "learning_rate_init": 0.00034889766548903674
+  }
+}
